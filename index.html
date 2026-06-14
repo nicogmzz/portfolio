@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nico - Developer</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+
+        <header>
+            <nav>
+                <span class="logo">Nico</span>
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="hero">
+            <h1>Hola, soy <span class="nombre-destacado">Nico</span></h1>
+            <p>Desarrollador web en formación. Apasionado por el código, el fitness y construir cosas desde cero.</p>
+            <a href="#proyectos" class="btn-principal">Ver mis proyectos</a>
+        </section>
+
+        <main>
+            <section id="sobre-mi">
+                <h2>Sobre mí</h2>
+                <p>Estoy completando el Máster Full Stack + IA de Conquer Blocks. Me apasiona crear productos digitales y aprender cada día.</p>
+            </section>
+
+            <section id="proyectos">
+                <h2>Proyectos</h2>
+                <div class="grid-proyectos">
+                    <div class="tarjeta-proyecto">
+                        <h3>Mi primera web</h3>
+                        <p>Página personal construida con HTML, CSS y JavaScript.</p>
+                        <a href="https://github.com/nicogmzz" class="btn-secundario">Ver en GitHub</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="habilidades">
+                <h2>Habilidades</h2>
+                <div class="grid-habilidades">
+                    <span class="habilidad">HTML</span>
+                    <span class="habilidad">CSS</span>
+                    <span class="habilidad">JavaScript</span>
+                    <span class="habilidad">Git</span>
+                    <span class="habilidad">GitHub</span>
+                </div>
+            </section>
+
+            <section id="contacto">
+                <h2>Contacto</h2>
+                <form id="form-contacto">
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                    <input type="email" id="email" placeholder="Tu email" required>
+                    <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+                <p id="mensaje-confirmacion"></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Hecho por Nico · 2026 <a href="https://github.com/nicogmzz">GitHub</a></p>
+        </footer>
+
+        <script src="script.js"></script>
+        
+    </body>
+</html>
